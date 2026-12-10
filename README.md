@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/hero-3d.svg" alt="SHUBH GUDKA — Computer Engineering Diploma Student | Python Developer | Aspiring Data Scientist" width="100%" />
+  <img src="./assets/hero-3d.svg" alt="SHUBH GUDKA — Computer Engineering Diploma Student | Python Developer | Aspiring AI/ML ENGINEER" width="100%" />
 
   <br><br>
 
