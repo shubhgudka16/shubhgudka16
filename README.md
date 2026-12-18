@@ -1,135 +1,52 @@
-<div align="center">
+# Hi, I'm Shubh Gudka 👋
 
-  <img src="./assets/hero-3d.svg" alt="SHUBH GUDKA — Computer Engineering Diploma Student | Python Developer | Aspiring AI/ML ENGINEER" width="100%" />
-
-  <br><br>
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&height=42&lines=Computer+Engineering+Diploma+Student;Python+Developer+%26+Software+Builder;AI%2C+Machine+Learning+%26+Data+Science+Enthusiast" alt="Animated Introduction" />
-  </a>
-
-  <br><br>
-
-  <a href="https://github.com/shubhgudka16" target="_blank">
-    <img src="./assets/social-github.svg" alt="GitHub" width="168" height="44" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shubh-gudka-473b732b3" target="_blank">
-    <img src="./assets/social-linkedin.svg" alt="LinkedIn" width="168" height="44" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:shubhgudka66@gmail.com">
-    <img src="./assets/social-email.svg" alt="Email" width="168" height="44" />
-  </a>
-
-</div>
-
-<br>
-
-<img src="./assets/divider-3d.svg" alt="" width="100%" />
+Final-Year Computer Engineering Diploma Student | Python Developer | Aspiring Data Scientist
 
 ## 👨‍💻 About Me
 
-I am a final-year **Computer Engineering Diploma student** from **Jamnagar, Gujarat, India**, passionate about building practical software and applying **Python**, **Artificial Intelligence**, **Machine Learning**, and **Data Science** to solve real-world problems.
+I'm a final-year Computer Engineering diploma student based in Jamnagar, Gujarat, India.
 
-- 🎓 **Education:** Final-Year Computer Engineering Diploma Student in Jamnagar, Gujarat, India.
-- 💻 **Software Development:** Designing clean, structured applications with Python and modern web fundamentals.
-- 🐍 **Python Experience:** Writing maintainable scripts, data workflows, and practical end-to-end projects.
-- 🤖 **AI, ML & Data Science:** Exploring supervised machine learning models, data preprocessing, and predictive analytics.
-- 🎯 **Goal:** Building reliable, real-world technology solutions that turn data into actionable insights.
-
-<div align="center">
-  <img src="./assets/about-3d.svg" alt="3D Showcase: Python & Software Dev, Computer Engineering, AI, ML & Data Science" width="100%" />
-</div>
-
-<br>
-
-<img src="./assets/divider-3d.svg" alt="" width="100%" />
+- I enjoy building software in Python to solve real-world problems.
+- I'm exploring artificial intelligence, machine learning, and data science.
+- My goal is to become an AI engineer.
 
 ## 🛠️ Technical Skills
 
-<div align="center">
-  <img src="./assets/tech-stack-3d.svg" alt="Technical Skills: Programming Languages, Data Science & ML, Web Development, Databases, Tools & Platforms" width="100%" />
-</div>
-
-<br>
-
-<img src="./assets/divider-3d.svg" alt="" width="100%" />
+| Category | Technologies |
+| --- | --- |
+| Programming Languages | Python, C, Java, JavaScript, PHP |
+| Web Development | HTML, CSS, Bootstrap, Tailwind CSS |
+| Data Science & ML | NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow |
+| Databases | SQL, MySQL |
+| Tools & Platforms | Git, GitHub, VS Code, Jupyter Notebook |
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shubhgudka16/campus-connect">
-        <img src="./assets/project-campus-connect.svg" alt="Campus Connect — View Project" width="100%" />
-      </a>
-    </td>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shubhgudka16/credit-card-fraud-transaction-detection">
-        <img src="./assets/project-fraud-detection.svg" alt="Credit Card Fraud Transaction Detection — View Project" width="100%" />
-      </a>
-    </td>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shubhgudka16/House-Price-Prediction">
-        <img src="./assets/project-house-price.svg" alt="House Price Prediction — View Project" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+- **[Campus Connect](https://github.com/shubhgudka16/campus-connect)**\
+  A campus web application with a PHP backend and a SQL database.\
+  *HTML, CSS, JavaScript, PHP, SQL*
 
-<br>
+- **[Credit Card Fraud Transaction Detection](https://github.com/shubhgudka16/credit-card-fraud-transaction-detection)**\
+  Uses logistic regression to flag potentially fraudulent transactions. Random undersampling balances the training data.\
+  *Python, NumPy, Pandas, Scikit-learn*
 
-<img src="./assets/divider-3d.svg" alt="" width="100%" />
+- **[House Price Prediction](https://github.com/shubhgudka16/House-Price-Prediction)**\
+  Estimates house prices using a linear regression model trained on King County property sales data.\
+  *Python, Pandas, Matplotlib, Scikit-learn*
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats-salesp07.vercel.app/api?username=shubhgudka16&show_icons=true&bg_color=0B1120&title_color=22D3EE&icon_color=8B5CF6&text_color=F8FAFC&border_color=1E293B&border_radius=12" alt="Shubh Gudka GitHub Profile Stats" />
-  &nbsp;
-  <img height="175" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=shubhgudka16&layout=compact&bg_color=0B1120&title_color=22D3EE&text_color=F8FAFC&border_color=1E293B&border_radius=12" alt="Most Used Languages" />
-</div>
+![GitHub Profile Statistics](https://github-stats-extended.vercel.app/api?username=shubhgudka16&custom_title=GitHub%20Profile%20Statistics&hide_rank=true&card_width=390&theme_light=light_github&theme_dark=dark_github&disable_animations=true)
 
-<br>
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=shubhgudka16&layout=compact&card_width=390&theme_light=light_github&theme_dark=dark_github&disable_animations=true)
 
-<div align="center">
-  <img height="175" src="https://streak-stats.demolab.com?user=shubhgudka16&background=0B1120&border=1E293B&stroke=1E293B&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=F8FAFC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CBD5E1&border_radius=12" alt="GitHub Streak Stats" />
-  &nbsp;
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhgudka16&theme=tokyonight" alt="GitHub Activity & Profile Summary" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=shubhgudka16&amp;card_width=390&amp;theme=github-dark-blue&amp;border=3d444d&amp;stroke=3d444d&amp;disable_animations=true">
+  <img alt="GitHub Streak Statistics" src="https://streak-stats.demolab.com/?user=shubhgudka16&amp;card_width=390&amp;border=d1d9e0&amp;ring=0969da&amp;fire=0969da&amp;currStreakLabel=0969da&amp;disable_animations=true">
+</picture>
 
-<br>
+## 🤝 Connect With Me
 
-### 📅 Yearly Contribution Graph
+I'm interested in collaborating on Python, machine learning, and data science projects.
 
-<div align="center">
-  <img src="https://ghchart.rshah.org/22D3EE/shubhgudka16" alt="Shubh Gudka Yearly GitHub Contribution Graph" width="95%" />
-</div>
-
-<br>
-
-<img src="./assets/divider-3d.svg" alt="" width="100%" />
-
-## 🤝 Let’s Connect
-
-I’m always open to collaborating on **Python**, **AI & Machine Learning**, and **Data Science** projects or connecting with fellow developers.
-
-<div align="center">
-  <a href="https://github.com/shubhgudka16" target="_blank">
-    <img src="./assets/social-github.svg" alt="GitHub — shubhgudka16" width="168" height="44" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shubh-gudka-473b732b3" target="_blank">
-    <img src="./assets/social-linkedin.svg" alt="LinkedIn — shubh-gudka" width="168" height="44" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:shubhgudka66@gmail.com">
-    <img src="./assets/social-email.svg" alt="Email — shubhgudka66@gmail.com" width="168" height="44" />
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="./assets/footer-3d.svg" alt="Thank You for Visiting My Profile — Shubh Gudka" width="100%" />
-</div>
+[GitHub](https://github.com/shubhgudka16) · [LinkedIn](https://www.linkedin.com/in/shubh-gudka-473b732b3) · [Email](mailto:shubhgudka66@gmail.com)
