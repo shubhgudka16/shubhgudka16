@@ -10,7 +10,7 @@ I'm **Shubh**, a final-year Computer Engineering diploma student at Government P
 
 ## <img src="./assets/projects.svg" width="25" alt=""> Featured projects
 
-### [Campus Connect](https://github.com/shubhgudka16/campus-connect)
+### [Campus Connect](https://github.com/shubhgudka16/Campus---Connect)
 
 Students can report campus issues, track repairs and give feedback. Administrators can assign complaints to technicians and review completed work.
 
